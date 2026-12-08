@@ -1,5 +1,12 @@
 # ChangeLog
 
+## 0.6.0 (12/08/2026)
+
+### Breaking changes
+
+- Removed the legacy `EBay.ListingMetadata.RequestOptions` type, which was shadowing `EBay.ListingMetadata.Configuration.RequestOptions`. All REST client methods now accept `EBay.ListingMetadata.Configuration.RequestOptions` (where `Headers` is pre-initialized and case-insensitive). Pass per-call access tokens via the method's `accessToken` parameter instead of `RequestOptions.AccessToken`.
+- Removed unused legacy response models under `EBay.ListingMetadata.Models.*` (`Catalog`, `Charity`, `Common`, `Metadata`, and `Taxonomy`). Use the generated models under `EBay.ListingMetadata.Generated.*` instead.
+
 ## 0.5.0 (11/26/2026)
 
 ### Added
