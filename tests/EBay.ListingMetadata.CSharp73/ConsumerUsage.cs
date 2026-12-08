@@ -19,8 +19,7 @@ namespace EBay.ListingMetadata.CSharp73
                 DiagnosticLogging = true,
                 TaxonomyBaseUrl = "https://ebay-proxy.example.com/commerce/taxonomy/v1",
                 AllowedHosts = { "ebay-proxy.example.com" },
-                // Qualified: an unused EBay.ListingMetadata.RequestOptions (pre-existing) shadows the real type.
-                DefaultRequestOptions = new Configuration.RequestOptions
+                DefaultRequestOptions = new RequestOptions
                 {
                     Headers = new Dictionary<string, string> { { "X-EBAY-C-MARKETPLACE-ID", "EBAY_US" } }
                 }
