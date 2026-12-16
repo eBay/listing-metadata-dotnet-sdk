@@ -65,10 +65,15 @@ public class ListingMetadataClient : IDisposable
         var tokenContext = new AsyncLocalTokenContext();
         var auth = new BaseBearerTokenAuthenticationProvider(new KiotaAuthProvider(config, tokenContext));
         var owned = new List<HttpClient>();
-        HttpClient Build(DelegatingHandler logging, string baseUrl)
+        HttpClient Build(DelegatingHandler outer, string baseUrl)
         {
-            logging.InnerHandler = primaryHandler();
-            var client = new HttpClient(logging, disposeHandlers)
+            var innermost = outer;
+            while (innermost.InnerHandler is DelegatingHandler inner)
+            {
+                innermost = inner;
+            }
+            innermost.InnerHandler = primaryHandler();
+            var client = new HttpClient(outer, disposeHandlers)
             {
                 BaseAddress = new Uri(baseUrl),
                 Timeout = config.HttpTimeout
@@ -76,7 +81,9 @@ public class ListingMetadataClient : IDisposable
             owned.Add(client);
             return client;
         }
-        InitializeRestClients(auth, config, tokenContext, endpoint => Build(new DiagnosticLoggingHandler(config), endpoint.BaseUrl));
+        InitializeRestClients(auth, config, tokenContext, endpoint => Build(
+            new DiagnosticLoggingHandler(config) { InnerHandler = new ContentHeadersHandler() },
+            endpoint.BaseUrl));
         _ownedClients = [.. owned];
     }
 

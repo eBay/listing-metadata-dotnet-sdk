@@ -23,15 +23,11 @@
       }
     }
   ],
-  "security": [
-    {}
-  ],
+  "security": [{}],
   "paths": {
     "/category_tree/{category_tree_id}/fetch_item_aspects": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "summary": "Get item aspects for all leaf categories in a marketplace",
         "description": "This method returns a complete list of aspects for all of the leaf categories that belong to an eBay marketplace. The eBay marketplace is specified through the <b>category_tree_id</b> URI parameter.<br><br><span class=\"tablenote\"> <strong>Note:</strong> A successful call returns a payload as a gzipped JSON file sent as a binary file using the content-type:application/octet-stream in the response. This file may be large (over 100 MB, compressed). Extract the JSON file from the compressed file with a utility that handles .gz or .gzip. The open source <a href=\"https://github.com/eBay/taxonomy-sdk \" target=\"_blank\">Taxonomy SDK</a> can be used to compare the aspect metadata that is returned in this response. The <b>Taxonomy SDK</b> uses this call to surface changes (new, modified, and removed entities) between an updated version of a bulk downloaded file relative to a previous version.</span>",
         "operationId": "fetchItemAspects",
@@ -126,9 +122,7 @@
     },
     "/get_default_category_tree_id": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "summary": "Get the default category tree ID for a marketplace",
         "description": "A given eBay marketplace might use multiple category trees, but one of those trees is considered to be the default for that marketplace. This call retrieves a reference to the default category tree associated with the specified eBay marketplace ID. The response includes only the tree's unique identifier and version, which you can use to retrieve more details about the tree, its structure, and its individual category nodes.",
         "operationId": "getDefaultCategoryTreeId",
@@ -211,18 +205,14 @@
         },
         "security": [
           {
-            "api_auth": [
-              "https://api.ebay.com/oauth/api_scope"
-            ]
+            "api_auth": ["https://api.ebay.com/oauth/api_scope"]
           }
         ]
       }
     },
     "/category_tree/{category_tree_id}": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "summary": "Get a category tree",
         "description": "This method retrieves the complete category tree that is identified by the <b>category_tree_id</b> parameter. The value of <b>category_tree_id</b> was returned by the <a href=\"/develop/api/sell/taxonomy_api#sell-taxonomy_api-category_tree-getdefaultcategorytreeid\" >getDefaultCategoryTreeId</a> method in the <b>categoryTreeId</b> field. The response contains details of all nodes of the specified eBay category tree, as well as the eBay marketplaces that use this category tree.<br><br><span class=\"tablenote\"> <strong>Note:</strong> This method can return a very large payload, so gzip compression is supported. To enable gzip compression, include the <code>Accept-Encoding</code> header and set its value to <code>gzip</code> as shown below: <br><br><code>Accept-Encoding: gzip</code></span>",
         "operationId": "getCategoryTree",
@@ -320,18 +310,14 @@
         },
         "security": [
           {
-            "api_auth": [
-              "https://api.ebay.com/oauth/api_scope"
-            ]
+            "api_auth": ["https://api.ebay.com/oauth/api_scope"]
           }
         ]
       }
     },
     "/category_tree/{category_tree_id}/get_category_subtree": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "summary": "Get a category subtree",
         "description": "This method retrieves the details of all nodes of the category tree hierarchy (the subtree) below a specified category of a category tree. You identify the tree using the <b>category_tree_id</b> parameter, which was returned by the <a href=\"/develop/api/sell/taxonomy_api#sell-taxonomy_api-category_tree-getdefaultcategorytreeid\" >getDefaultCategoryTreeId</a> call in the <b>categoryTreeId</b> field.<br><br><span class=\"tablenote\"> <strong>Note:</strong> This method can return a very large payload, so gzip compression is supported. To enable gzip compression, include the <code>Accept-Encoding</code> header and set its value to <code>gzip</code> as shown below: <br><br><code>Accept-Encoding: gzip</code></span>",
         "operationId": "getCategorySubtree",
@@ -465,18 +451,14 @@
         },
         "security": [
           {
-            "api_auth": [
-              "https://api.ebay.com/oauth/api_scope"
-            ]
+            "api_auth": ["https://api.ebay.com/oauth/api_scope"]
           }
         ]
       }
     },
     "/category_tree/{category_tree_id}/get_category_suggestions": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "summary": "Get suggested categories for a keyword",
         "description": "This method returns an array of category tree leaf nodes in the specified category tree that are considered by eBay to most closely correspond to the query string <b>q</b>. Returned with each suggested node is a localized name for that category (based on the <b>Accept-Language</b> header specified for the call), and details about each of the category's ancestor nodes, extending from its immediate parent up to the root of the category tree.<br><br>You identify the tree using the <b>category_tree_id</b> parameter, which was returned by the <a href=\"/develop/api/sell/taxonomy_api#sell-taxonomy_api-category_tree-getdefaultcategorytreeid\" >getDefaultCategoryTreeId</a> call in the <b>categoryTreeId</b> field.<br><br><div class=\"msgbox_important\"><p class=\"msgbox_importantInDiv\"><span class=\"autonumber\"><b><span class=\"mcFormatColor\">Important! </span></b></span> This call is not supported in the Sandbox environment. It will return a response payload in which the <b>categoryName</b> fields contain random or boilerplate text regardless of the query submitted.</span></p></div><br><span class=\"tablenote\"><strong>Note:</strong> Category suggestions returned by this method are partially determined by live inventory data on the eBay platform. In cases where items with similar titles are miscategorized, this may influence the recommendations returned and cause a less accurate category to rank higher. Suggestions should be treated as recommendations rather than authoritative classifications.</span>",
         "operationId": "getCategorySuggestions",
@@ -592,18 +574,14 @@
         },
         "security": [
           {
-            "api_auth": [
-              "https://api.ebay.com/oauth/api_scope"
-            ]
+            "api_auth": ["https://api.ebay.com/oauth/api_scope"]
           }
         ]
       }
     },
     "/category_tree/{category_tree_id}/get_item_aspects_for_category": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "description": "This method returns a list of <i>aspects</i> that are appropriate or necessary for accurately describing items in the specified leaf category. Each aspect identifies an item attribute (for example, color,) for which the seller will be required or encouraged to provide a value (or variation values) when offering an item in that category on eBay.<br><br>For each aspect, this method provides complete metadata, including: <ul><li>The aspect's data type, format, and entry mode</li><li>Whether the aspect is required in listings</li><li>Whether the aspect can be used for item variations</li><li>Whether the aspect accepts multiple values for an item</li><li>Allowed values for the aspect</li></ul> Use this information to construct an interface through which sellers can enter or select the appropriate values for their items or item variations. Once you collect those values, include them as product aspects when creating inventory items using the Inventory API.",
         "operationId": "getItemAspectsForCategory",
         "parameters": [
@@ -744,9 +722,7 @@
     },
     "/category_tree/{category_tree_id}/get_compatibility_properties": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "summary": "Get compatibility properties for a compatibility-enabled category",
         "description": "This method retrieves the compatible vehicle aspects that are used to define a motor vehicle that is compatible with a motor vehicle part or accessory. The values that are retrieved here might include motor vehicle aspects such as 'Make', 'Model', 'Year', 'Engine', and 'Trim', and each of these aspects are localized for the eBay marketplace.<br><br> The <strong>category_tree_id</strong> value is passed in as a path parameter, and this value identifies the eBay category tree. The <strong>category_id</strong> value is passed in as a query parameter, as this parameter is also required. The specified category must be a category that supports parts compatibility.<br><br> At this time, this operation only supports parts and accessories listings for cars, trucks, and motorcycles (not boats, power sports, or any other vehicle types). Only the following eBay marketplaces support parts compatibility:<ul><li>eBay US (Motors and non-Motors categories)</li><li>eBay Canada (Motors and non-Motors categories)</li><li>eBay UK</li><li>eBay Germany</li><li>eBay Australia</li><li>eBay France</li><li>eBay Italy</li><li>eBay Spain</li></ul>",
         "operationId": "getCompatibilityProperties",
@@ -877,18 +853,14 @@
         },
         "security": [
           {
-            "api_auth": [
-              "https://api.ebay.com/oauth/api_scope"
-            ]
+            "api_auth": ["https://api.ebay.com/oauth/api_scope"]
           }
         ]
       }
     },
     "/category_tree/{category_tree_id}/get_compatibility_property_values": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "summary": "Get compatibility property values for a compatibility-enabled category",
         "description": "This method retrieves applicable compatible vehicle property values based on the specified eBay marketplace, specified eBay category, and filters used in the request. Compatible vehicle properties are returned in the <strong>compatibilityProperties.name</strong> field of a <a href=\"/develop/api/sell/taxonomy_api#sell-taxonomy_api-category_tree-getcompatibilityproperties\" >getCompatibilityProperties</a> response. <br><br> One compatible vehicle property applicable to the specified eBay marketplace and eBay category is specified through the required <strong>compatibility_property</strong> filter. Then, the user has the option of further restricting the compatible vehicle property values that are returned in the response by specifying one or more compatible vehicle property name/value pairs through the <strong>filter</strong> query parameter.<br><br>See the documentation in <strong>URI parameters</strong> section for more information on using the <strong>compatibility_property</strong> and <strong>filter</strong> query parameters together to customize the data that is retrieved.",
         "operationId": "getCompatibilityPropertyValues",
@@ -1056,18 +1028,14 @@
         },
         "security": [
           {
-            "api_auth": [
-              "https://api.ebay.com/oauth/api_scope"
-            ]
+            "api_auth": ["https://api.ebay.com/oauth/api_scope"]
           }
         ]
       }
     },
     "/category_tree/{category_tree_id}/get_expired_categories": {
       "get": {
-        "tags": [
-          "category_tree"
-        ],
+        "tags": ["category_tree"],
         "description": "This method retrieves the mappings of expired leaf categories in the specified category tree to their corresponding active leaf categories. Note that in some cases, several expired categories are mapped to a single active category.<br><br><span class=\"tablenote\"><b>Note:</b> This method only returns information about categories that have been mapped (i.e., combined categories and split categories). It does not return information about expired categories that have no corresponding active categories. When a category expires in this manner, any completed items that were listed in the expired category can still be found, but new listings cannot be created in the category.</span>",
         "operationId": "getExpiredCategories",
         "parameters": [
@@ -1152,9 +1120,7 @@
         },
         "security": [
           {
-            "api_auth": [
-              "https://api.ebay.com/oauth/api_scope"
-            ]
+            "api_auth": ["https://api.ebay.com/oauth/api_scope"]
           }
         ],
         "summary": "Get expired categories for a marketplace"
@@ -1194,11 +1160,7 @@
       },
       "Aspect": {
         "type": "object",
-        "required": [
-          "aspectConstraint",
-          "aspectValues",
-          "localizedAspectName"
-        ],
+        "required": ["aspectConstraint", "aspectValues", "localizedAspectName"],
         "properties": {
           "aspectConstraint": {
             "description": "Information about the formatting, occurrence, and support of this aspect.",
@@ -1225,17 +1187,12 @@
       "AspectAdvancedDataTypeEnum": {
         "type": "string",
         "description": "This enumerated type indicates any additional requirements associated with the data type of an aspect. <br><br>Currently, the only supported value is <code>NUMERIC_RANGE</code>. | - **NUMERIC_RANGE**: This enum value indicates that the aspect value must be in numeric range format.",
-        "enum": [
-          "NUMERIC_RANGE"
-        ]
+        "enum": ["NUMERIC_RANGE"]
       },
       "AspectApplicableToEnum": {
         "type": "string",
         "description": "This enumeration type contains values that indicate if an product aspect is applicable to an eBay catalog product within a category or applicable to a particular instance of an item/product. | - **ITEM**: This enum value indicates that the aspect identified by the <b>aspects.localizedAspectName</b> field is an item/instance aspect, the value of which can vary for each item/product in the specified category. Sellers can set this aspect to a different value for each listing as appropriate. For item/instance aspects, the seller should also pay attention to the <b>aspectMaxLength</b> field (if returned), as the value for this field will be the maximum number of characters that the seller can use for the corresponding value for the instance aspect. - **PRODUCT**: The aspect in the <b>aspects.localizedAspectName</b> field is a catalog product aspect, the value of which can vary for each eBay catalog product in the specified category, but cannot vary for eBay listings based on the same catalog product. Sellers cannot change the value of aspects that are based on a catalog product.",
-        "enum": [
-          "ITEM",
-          "PRODUCT"
-        ]
+        "enum": ["ITEM", "PRODUCT"]
       },
       "AspectConstraint": {
         "type": "object",
@@ -1302,18 +1259,11 @@
       "AspectDataTypeEnum": {
         "type": "string",
         "description": "This enumerated type contains a list of the available data types that can be specified as required for an aspect's values. | - **DATE**: This enum value indicates that the data type used for the product aspect value is a date. Dates can be expressed in different formats, so see the corresponding <b>aspectFormat</b> field for the required syntax/structure of date values for the product aspect value. - **NUMBER**: This enum value indicates that the data type used for the product aspect value is a a numeric value. Numeric values can be expressed in different formats, so see the corresponding <b>aspectFormat</b> field for the required syntax/structure of number values for the product aspect value. - **STRING**: This enum value indicates that the data type used for the product aspect value is a string. - **STRING_ARRAY**: This enum value is reserved for internal or future use.",
-        "enum": [
-          "DATE",
-          "NUMBER",
-          "STRING",
-          "STRING_ARRAY"
-        ]
+        "enum": ["DATE", "NUMBER", "STRING", "STRING_ARRAY"]
       },
       "AspectMetadata": {
         "type": "object",
-        "required": [
-          "aspects"
-        ],
+        "required": ["aspects"],
         "properties": {
           "aspects": {
             "type": "array",
@@ -1328,24 +1278,16 @@
       "AspectModeEnum": {
         "type": "string",
         "description": "This enumerated type contains a list of the possible modes in which values of a product brand or aspect must be specified by the seller. | - **FREE_TEXT**: This enum value indicates that the seller can either select from a set of provided values, or manually enter a new value. - **SELECTION_ONLY**: This enum value indicates that the seller must select from a set of provided values.",
-        "enum": [
-          "FREE_TEXT",
-          "SELECTION_ONLY"
-        ]
+        "enum": ["FREE_TEXT", "SELECTION_ONLY"]
       },
       "AspectUsageEnum": {
         "type": "string",
         "description": "This enumerated type is used to indicate whether an aspect is recommended or optional. | - **RECOMMENDED**: This enum value is returned if the corresponding aspect is either required (<b>aspectRequired</b>: <code>true</code>) or recommended for the listing category. If a recommended aspect is not hard-mandated/required (<b>aspectRequired</b>: <code>false</code>), it is still highly recommended that the seller pass in the aspect name/value pair(s) if the aspect information is applicable and known, as this will ensure that the product listing is as complete and accurate as possible. It is also a good idea to pass in recommended aspects as these aspects may become mandated in the future. - **OPTIONAL**: This enum value indicates that the corresponding aspect is optional for the listing category. Like this enumeration value alludes to, it is optional that you pass in this aspect name/value pair, but if the aspect information is applicable and known, it is still a very good idea to pass in optional aspects, as this will ensure that the product listing is as complete and accurate as possible.",
-        "enum": [
-          "RECOMMENDED",
-          "OPTIONAL"
-        ]
+        "enum": ["RECOMMENDED", "OPTIONAL"]
       },
       "AspectValue": {
         "type": "object",
-        "required": [
-          "localizedValue"
-        ],
+        "required": ["localizedValue"],
         "properties": {
           "localizedValue": {
             "type": "string",
@@ -1363,10 +1305,7 @@
       },
       "BaseCategoryTree": {
         "type": "object",
-        "required": [
-          "categoryTreeId",
-          "categoryTreeVersion"
-        ],
+        "required": ["categoryTreeId", "categoryTreeVersion"],
         "properties": {
           "categoryTreeId": {
             "type": "string",
@@ -1381,10 +1320,7 @@
       },
       "Category": {
         "type": "object",
-        "required": [
-          "categoryId",
-          "categoryName"
-        ],
+        "required": ["categoryId", "categoryName"],
         "properties": {
           "categoryId": {
             "type": "string",
@@ -1399,9 +1335,7 @@
       },
       "CategoryAspect": {
         "description": "This type defines information about a category and the aspects used to describe items in that category.",
-        "required": [
-          "category"
-        ],
+        "required": ["category"],
         "type": "object",
         "properties": {
           "category": {
@@ -1419,11 +1353,7 @@
       },
       "CategorySubtree": {
         "type": "object",
-        "required": [
-          "categorySubtreeNode",
-          "categoryTreeId",
-          "categoryTreeVersion"
-        ],
+        "required": ["categorySubtreeNode", "categoryTreeId", "categoryTreeVersion"],
         "properties": {
           "categorySubtreeNode": {
             "description": "Contains details of all nodes of the category subtree hierarchy below a specified node. This is a recursive structure.",
@@ -1442,11 +1372,7 @@
       },
       "CategorySuggestion": {
         "type": "object",
-        "required": [
-          "category",
-          "categoryTreeNodeAncestors",
-          "categoryTreeNodeLevel"
-        ],
+        "required": ["category", "categoryTreeNodeAncestors", "categoryTreeNodeLevel"],
         "properties": {
           "category": {
             "description": "Contains details about the suggested category.",
@@ -1473,11 +1399,7 @@
       },
       "CategorySuggestionResponse": {
         "type": "object",
-        "required": [
-          "categorySuggestions",
-          "categoryTreeId",
-          "categoryTreeVersion"
-        ],
+        "required": ["categorySuggestions", "categoryTreeId", "categoryTreeVersion"],
         "properties": {
           "categorySuggestions": {
             "type": "array",
@@ -1530,10 +1452,7 @@
       },
       "CategoryTreeNode": {
         "type": "object",
-        "required": [
-          "category",
-          "categoryTreeNodeLevel"
-        ],
+        "required": ["category", "categoryTreeNodeLevel"],
         "properties": {
           "category": {
             "description": "Contains details about the current category tree node.",
@@ -1564,10 +1483,7 @@
       },
       "CompatibilityProperty": {
         "type": "object",
-        "required": [
-          "name",
-          "localizedName"
-        ],
+        "required": ["name", "localizedName"],
         "properties": {
           "name": {
             "type": "string",
@@ -1582,9 +1498,7 @@
       },
       "CompatibilityPropertyValue": {
         "type": "object",
-        "required": [
-          "value"
-        ],
+        "required": ["value"],
         "properties": {
           "value": {
             "type": "string",
@@ -1612,11 +1526,7 @@
           "category": {
             "type": "string",
             "description": "The category type for this error or warning.",
-            "enum": [
-              "APPLICATION",
-              "BUSINESS",
-              "REQUEST"
-            ]
+            "enum": ["APPLICATION", "BUSINESS", "REQUEST"]
           },
           "domain": {
             "type": "string",
@@ -1662,12 +1572,7 @@
           }
         },
         "description": "This type defines the fields that can be returned in an error.",
-        "required": [
-          "category",
-          "domain",
-          "errorId",
-          "message"
-        ]
+        "required": ["category", "domain", "errorId", "message"]
       },
       "ErrorParameter": {
         "type": "object",
@@ -1684,9 +1589,7 @@
       },
       "ExpiredCategories": {
         "type": "object",
-        "required": [
-          "expiredCategories"
-        ],
+        "required": ["expiredCategories"],
         "properties": {
           "expiredCategories": {
             "type": "array",
@@ -1700,10 +1603,7 @@
       },
       "ExpiredCategory": {
         "type": "object",
-        "required": [
-          "fromCategoryId",
-          "toCategoryId"
-        ],
+        "required": ["fromCategoryId", "toCategoryId"],
         "properties": {
           "fromCategoryId": {
             "type": "string",
@@ -1747,11 +1647,7 @@
       },
       "GetCategoriesAspectResponse": {
         "description": "The base response type of the <b>fetchItemAspects</b> method.",
-        "required": [
-          "categoryTreeId",
-          "categoryTreeVersion",
-          "categoryAspects"
-        ],
+        "required": ["categoryTreeId", "categoryTreeVersion", "categoryAspects"],
         "type": "object",
         "properties": {
           "categoryTreeId": {
@@ -1773,9 +1669,7 @@
       },
       "GetCompatibilityMetadataResponse": {
         "type": "object",
-        "required": [
-          "compatibilityProperties"
-        ],
+        "required": ["compatibilityProperties"],
         "properties": {
           "compatibilityProperties": {
             "type": "array",
@@ -1789,9 +1683,7 @@
       },
       "GetCompatibilityPropertyValuesResponse": {
         "type": "object",
-        "required": [
-          "compatibilityPropertyValues"
-        ],
+        "required": ["compatibilityPropertyValues"],
         "properties": {
           "compatibilityPropertyValues": {
             "type": "array",
@@ -1806,10 +1698,7 @@
       "ItemToAspectCardinalityEnum": {
         "type": "string",
         "description": "This enumerated type indicates whether a given aspect can accept single or multiple values for items in a given category. | - **MULTI**: This enum value indicates that multiple values can be specified for this aspect of the category. - **SINGLE**: This enum value indicates that only a single value can be specified for this aspect of the category.",
-        "enum": [
-          "MULTI",
-          "SINGLE"
-        ]
+        "enum": ["MULTI", "SINGLE"]
       },
       "MarketplaceIdEnum": {
         "type": "object",

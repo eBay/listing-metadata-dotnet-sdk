@@ -47,7 +47,7 @@ public sealed class TaxonomyClient
             accessToken,
             () => _kiota.Category_tree[categoryTreeId].Fetch_item_aspects.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -64,7 +64,7 @@ public sealed class TaxonomyClient
             () => _kiota.Get_default_category_tree_id.GetAsync(cfg =>
         {
             cfg.QueryParameters.MarketplaceId = marketplaceId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -85,7 +85,7 @@ public sealed class TaxonomyClient
             {
                 cfg.Headers.TryAdd("Accept-Encoding", acceptEncoding);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -108,7 +108,7 @@ public sealed class TaxonomyClient
             {
                 cfg.Headers.TryAdd("Accept-Encoding", acceptEncoding);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -126,7 +126,7 @@ public sealed class TaxonomyClient
             () => _kiota.Category_tree[categoryTreeId].Get_category_suggestions.GetAsync(cfg =>
         {
             cfg.QueryParameters.Q = q;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -144,7 +144,7 @@ public sealed class TaxonomyClient
             () => _kiota.Category_tree[categoryTreeId].Get_item_aspects_for_category.GetAsync(cfg =>
         {
             cfg.QueryParameters.CategoryId = categoryId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -162,7 +162,7 @@ public sealed class TaxonomyClient
             () => _kiota.Category_tree[categoryTreeId].Get_compatibility_properties.GetAsync(cfg =>
         {
             cfg.QueryParameters.CategoryId = categoryId;
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -187,7 +187,7 @@ public sealed class TaxonomyClient
             {
                 cfg.QueryParameters.Filter = filter;
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -203,6 +203,6 @@ public sealed class TaxonomyClient
             accessToken,
             () => _kiota.Category_tree[categoryTreeId].Get_expired_categories.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }
