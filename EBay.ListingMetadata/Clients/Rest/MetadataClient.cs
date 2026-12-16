@@ -61,7 +61,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Encoding", acceptEncoding);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -89,7 +89,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -118,7 +118,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -139,7 +139,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -174,7 +174,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -196,7 +196,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -246,7 +246,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -279,7 +279,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -307,7 +307,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -325,7 +325,7 @@ public sealed class MetadataClient
             accessToken,
             () => _kiota.Marketplace[marketplaceId].Get_minimum_listing_price_policies.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -354,7 +354,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -387,7 +387,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -404,7 +404,7 @@ public sealed class MetadataClient
             accessToken,
             () => _kiota.Marketplace[marketplaceId].Get_product_safety_labels.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -431,7 +431,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -464,7 +464,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -492,7 +492,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -520,7 +520,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -541,7 +541,7 @@ public sealed class MetadataClient
             () => _kiota.Compatibilities.Get_compatibilities_by_specification.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -562,7 +562,7 @@ public sealed class MetadataClient
             () => _kiota.Compatibilities.Get_compatibility_property_names.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -583,7 +583,7 @@ public sealed class MetadataClient
             () => _kiota.Compatibilities.Get_compatibility_property_values.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -603,7 +603,7 @@ public sealed class MetadataClient
             () => _kiota.Compatibilities.Get_multi_compatibility_property_values.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -624,7 +624,7 @@ public sealed class MetadataClient
             () => _kiota.Compatibilities.Get_product_compatibilities.PostAsync(body, cfg =>
         {
             cfg.Headers.TryAdd("X-EBAY-C-MARKETPLACE-ID", xEBAYCMARKETPLACEID);
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -647,7 +647,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -669,7 +669,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -693,7 +693,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -716,7 +716,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -738,7 +738,7 @@ public sealed class MetadataClient
             {
                 cfg.Headers.TryAdd("Accept-Language", acceptLanguage);
             }
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 
     /// <summary>
@@ -764,6 +764,6 @@ public sealed class MetadataClient
             accessToken,
             () => _kiota.Country[countryCode].Sales_tax_jurisdiction.GetAsync(cfg =>
         {
-            RestInvocation.ApplyHeaders(cfg.Headers, _config, requestOptions);
+            RestInvocation.ApplyHeaders(cfg, _config, requestOptions);
         }, ct));
 }
