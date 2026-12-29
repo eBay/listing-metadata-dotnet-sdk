@@ -7,7 +7,13 @@ Look up the catalog, categories, item aspects, marketplace listing policies and 
 
 ## Installation
 
-The package `EBay.ListingMetadata` is not on nuget.org yet. Reference the project, or build the package and add it to a local feed:
+Install from [NuGet](https://www.nuget.org/packages/EBay.ListingMetadata):
+
+```bash
+dotnet add package EBay.ListingMetadata
+```
+
+Or build from source:
 
 ```bash
 dotnet pack EBay.ListingMetadata -c Release -o artifacts/packages
