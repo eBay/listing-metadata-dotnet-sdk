@@ -29,7 +29,7 @@ namespace EBay.ListingMetadata.Generated.Metadata.Models
     {
         /// <summary>Stores additional data not described in the OpenAPI description found when deserializing. Can be used for serialization as well.</summary>
         public IDictionary<string, object> AdditionalData { get; set; }
-        /// <summary>Additional information about the the condition of the item that is not included in the &lt;b&gt;conditionDescriptorValueHelpText&lt;/b&gt; field.</summary>
+        /// <summary>Additional information about the condition of the item that is not included in the &lt;b&gt;conditionDescriptorValueHelpText&lt;/b&gt; field.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? ConditionDescriptorValueAdditionalHelpText { get; set; }

@@ -4,7 +4,7 @@
     "title": "Metadata API",
     "description": "The Metadata API provides crucial configuration details necessary for managing listings across various eBay marketplaces. This includes retrieving detailed eBay category listing policies, such as supported item conditions and multiple-variation structures; accessing sales tax jurisdiction information for setting up tax tables in supported countries; and obtaining hazardous material and product safety label data for regulatory compliance in listing flows. The API is essential for sellers and developers needing up-to-date, marketplace-specific policy and jurisdictional information to accurately create and manage their listings.",
     "contact": {
-      "name": "eBay Inc,"
+      "name": "eBay Inc."
     },
     "license": {
       "name": "eBay API License Agreement",
@@ -164,7 +164,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -327,7 +327,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -490,7 +490,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -608,7 +608,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -782,7 +782,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -900,7 +900,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -927,7 +927,7 @@
     "/marketplace/{marketplace_id}/get_item_condition_policies": {
       "get": {
         "tags": ["marketplace"],
-        "description": "This method returns item condition metadata on one, multiple, or all eBay categories on an eBay marketplace. This metadata consists of the different item conditions (with IDs) that an eBay category supports, and a boolean to indicate if an eBay category requires an item condition. <br><br>If applicable, this metadata also shows the different condition descriptors (with IDs) that an eBay category supports.<br><br><span class=\"tablenote\"><b>Note:</b> Currently, condition grading is only applicable to the following trading card leaf categories: <ul><li>Non-Sport Trading Card Singles</li><li>CCG Individual Cards</li><li>Sports Trading Cards Singles</li></ul>and the following coin categories:<ul><li>Coins: US</li><li>Coins: World</li><li>Coins: Canada</li><li>Coins: Ancient</li><li>Coins: Medieval</li></ul>Note that these coin categories are not leaf categories, so condition grading is available for all leaf categories descending from the above categories (except for rolls, sets, and lots).<br><br>Additionally, condition grading is available for Salvage items in select categories for eligible users. Use the <b>getItemConditionPolicies</b> method to see supported categories.</span><br>The identifier of the eBay marketplace is passed in as a path parameter, and unless one or more eBay category IDs are passed in through the <b>filter</b> query parameter, this method will return metadata on every single category for the specified marketplace. If you only want to view item condition metadata for one eBay category or a select group of eBay categories, you can pass in up to 50 eBay category ID through the <b>filter</b> query parameter.<br><br><span class=\"tablenote\"><span style=\"color:#FF0000\"><strong>Important:</strong></span> <b>Certified - Refurbished</b>-eligible sellers, and sellers who are eligible to list with the new values (EXCELLENT_REFURBISHED, VERY_GOOD_REFURBISHED, and GOOD_REFURBISHED) must use an OAuth token created with the <a href=\"/api-docs/static/oauth-authorization-code-grant.html\" target=\"_blank\">authorization code grant flow</a> and <b>https://api.ebay.com/oauth/api_scope/sell.inventory</b> scope in order to retrieve the refurbished conditions for the relevant categories.<br/><br/>Refurbished item conditions are only supported in the Australia, Canada, French Canada, Germany, France, Italy, UK, and US marketplaces. See the <a href=\"https://www.ebay.com/sellercenter/ebay-for-business/ebay-refurbished-program\" target=\"_blank\">eBay Refurbished Program</a> page in help center for the categories that support refurbished conditions. <br/><br/>These restricted item conditions will not be returned if an OAuth token created with the <a href=\"/api-docs/static/oauth-client-credentials-grant.html\" target=\"_blank\">client credentials grant flow</a> and <b>https://api.ebay.com/oauth/api_scope</b> scope is used, or if any seller is not eligible to list with that item condition. <br/><br/> See the <a href=\"/api-docs/static/oauth-scopes.html\" target=\"_blank\">Specifying OAuth scopes</a> topic for more information about specifying scopes.</span><br><span class=\"tablenote\"><span style=\"color:#478415\"><strong>Tip:</strong></span> This method can potentially return a very large response payload. eBay recommends that the response payload be compressed by passing in the <b>Accept-Encoding</b> request header and setting the value to <code>gzip</code>.</span>",
+        "description": "This method returns item condition metadata on one, multiple, or all eBay categories on an eBay marketplace. This metadata consists of the different item conditions (with IDs) that an eBay category supports, and a boolean to indicate if an eBay category requires an item condition. <br><br>If applicable, this metadata also shows the different condition descriptors (with IDs) that an eBay category supports.<br><br><span class=\"tablenote\"><b>Note:</b> Currently, condition grading is only applicable to the following trading card leaf categories: <ul><li>Non-Sport Trading Card Singles</li><li>CCG Individual Cards</li><li>Sports Trading Cards Singles</li></ul>and the following coin categories:<ul><li>Coins: US</li><li>Coins: World</li><li>Coins: Canada</li><li>Coins: Ancient</li><li>Coins: Medieval</li></ul>Note that these coin categories are not leaf categories, so condition grading is available for all leaf categories descending from the above categories (except for rolls, sets, and lots).<br><br>Additionally, condition grading is available for Salvage items in select categories for eligible users. Use the <b>getItemConditionPolicies</b> method to see supported categories.</span><br>The identifier of the eBay marketplace is passed in as a path parameter, and unless one or more eBay category IDs are passed in through the <b>filter</b> query parameter, this method will return metadata on every single category for the specified marketplace. If you only want to view item condition metadata for one eBay category or a select group of eBay categories, you can pass in up to 50 eBay category IDs through the <b>filter</b> query parameter.<br><br><span class=\"tablenote\"><span style=\"color:#FF0000\"><strong>Important:</strong></span> <b>Certified - Refurbished</b>-eligible sellers, and sellers who are eligible to list with the new values (EXCELLENT_REFURBISHED, VERY_GOOD_REFURBISHED, and GOOD_REFURBISHED) must use an OAuth token created with the <a href=\"/api-docs/static/oauth-authorization-code-grant.html\" target=\"_blank\">authorization code grant flow</a> and <b>https://api.ebay.com/oauth/api_scope/sell.inventory</b> scope in order to retrieve the refurbished conditions for the relevant categories.<br/><br/>Refurbished item conditions are only supported in the Australia, Canada, French Canada, Germany, France, Italy, UK, and US marketplaces. See the <a href=\"https://www.ebay.com/sellercenter/ebay-for-business/ebay-refurbished-program\" target=\"_blank\">eBay Refurbished Program</a> page in help center for the categories that support refurbished conditions. <br/><br/>These restricted item conditions will not be returned if an OAuth token created with the <a href=\"/api-docs/static/oauth-client-credentials-grant.html\" target=\"_blank\">client credentials grant flow</a> and <b>https://api.ebay.com/oauth/api_scope</b> scope is used, or if any seller is not eligible to list with that item condition. <br/><br/> See the <a href=\"/api-docs/static/oauth-scopes.html\" target=\"_blank\">Specifying OAuth scopes</a> topic for more information about specifying scopes.</span><br><span class=\"tablenote\"><span style=\"color:#478415\"><strong>Tip:</strong></span> This method can potentially return a very large response payload. eBay recommends that the response payload be compressed by passing in the <b>Accept-Encoding</b> request header and setting the value to <code>gzip</code>.</span>",
         "operationId": "getItemConditionPolicies",
         "parameters": [
           {
@@ -1074,7 +1074,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -1254,7 +1254,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -1417,7 +1417,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -1687,7 +1687,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -1861,7 +1861,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -1968,7 +1968,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -2112,7 +2112,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -2286,7 +2286,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -2449,7 +2449,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -2612,7 +2612,7 @@
                 "46000": {
                   "domain": "API_METADATA",
                   "category": "APPLICATION",
-                  "description": "There was a problem with an eBay internal system or process.Contact eBay developer support for assistance."
+                  "description": "There was a problem with an eBay internal system or process. Contact eBay developer support for assistance."
                 }
               }
             },
@@ -2768,7 +2768,7 @@
     "/compatibilities/get_compatibility_property_names": {
       "post": {
         "tags": ["compatibilities"],
-        "description": "This method is used to retrieve product compatibility property names for the specified compatibility-enabled category.<br><br>Compatibility property names can be used alongside the corresponding compatibility property value (retrieved using the <a href=\"/develop/api/sell/metadata_api#sell-metadata_api-compatibilities-getcompatibilitypropertyvalues\" >getCompatibilityPropertyValues</a> method) to describe the assembly for which an item is compatible.<br><br>The <b>categoryId</b> of the compatibility-enabled category for which to retrieve compatibility property names is required in the request body.<br><br>By default, all property names within the compatibility category of the specified compatibility-enable category are returned. You can limit the size of the result set by using the <b>dataset</b> array to specify the types of properties you want returned.",
+        "description": "This method is used to retrieve product compatibility property names for the specified compatibility-enabled category.<br><br>Compatibility property names can be used alongside the corresponding compatibility property value (retrieved using the <a href=\"/develop/api/sell/metadata_api#sell-metadata_api-compatibilities-getcompatibilitypropertyvalues\" >getCompatibilityPropertyValues</a> method) to describe the assembly for which an item is compatible.<br><br>The <b>categoryId</b> of the compatibility-enabled category for which to retrieve compatibility property names is required in the request body.<br><br>By default, all property names within the compatibility category of the specified compatibility-enabled category are returned. You can limit the size of the result set by using the <b>dataset</b> array to specify the types of properties you want returned.",
         "operationId": "getCompatibilityPropertyNames",
         "parameters": [
           {
@@ -3352,7 +3352,7 @@
     "/shipping/marketplace/{marketplace_id}/get_handling_times": {
       "get": {
         "tags": ["shipping:marketplace"],
-        "description": "This method retrieves a list of supported handling times for the specified marketplace. The handling time returned specifies the maximum number of business days the eBay site allows for shipping an item to domestic buyers after receiving a cleared payment. Handling times apply to both domestic and international orders. If the handling time is 1 day, the seller commits to dropping the item off for shipment one business day after payment clears. <p>Manage handing times using business policies through the <b>fulfillment_policy</b> resource of the <b>Account v1 API</b>.</p>",
+        "description": "This method retrieves a list of supported handling times for the specified marketplace. The handling time returned specifies the maximum number of business days the eBay site allows for shipping an item to domestic buyers after receiving a cleared payment. Handling times apply to both domestic and international orders. If the handling time is 1 day, the seller commits to dropping the item off for shipment one business day after payment clears. <p>Manage handling times using business policies through the <b>fulfillment_policy</b> resource of the <b>Account v1 API</b>.</p>",
         "operationId": "getHandlingTimes",
         "parameters": [
           {
@@ -3793,7 +3793,7 @@
           },
           "b2bVatEnabled": {
             "type": "boolean",
-            "description": "If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only."
+            "description": "If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not support B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only."
           },
           "categoryId": {
             "type": "string",
@@ -4018,13 +4018,13 @@
         "description": "This type defines the compatible property names and values associated with the product."
       },
       "CompatibilityTypeEnum": {
-        "description": "This enumerated type defines how the compatibility details are listed on the specified category. | - **SPECIFICATIONS**: The compatibility details are listed by the specifications of the part. For example, dimensions or other defining characteristics of the part. - **ASSEMBLY**: The compatibility details are listed by by the vehicle assembly information, such as make, model, year of production, and so on.",
+        "description": "This enumerated type defines how the compatibility details are listed on the specified category. | - **SPECIFICATIONS**: The compatibility details are listed by the specifications of the part. For example, dimensions or other defining characteristics of the part. - **ASSEMBLY**: The compatibility details are listed by the vehicle assembly information, such as make, model, year of production, and so on.",
         "type": "string",
         "enum": ["SPECIFICATIONS", "ASSEMBLY"]
       },
       "CompatibleVehicleTypeEnum": {
         "type": "string",
-        "description": "This type contains enumerated values defining different motor vehicle groups across eBay marketplaces. | - **US_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the US Motors marketplace. - **US_MOTORCYCLES**: This value indicates that the corresponding leaf category contains Motorcycles on the United States marketplace. - **DE_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the on the Germany marketplace. - **UK_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the on the Great Britain marketplace. - **US_ATV**: This value indicates that the corresponding leaf category contains ATVs on the United States marketplace. - **AU_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the on the Australia marketplace. - **US_BOATS**: This value indicates that the corresponding leaf category contains Boats on the United States marketplace. - **US_ATV_UTV**: This value indicates that the corresponding leaf category contains ATVs and UTVs on the United States marketplace. - **US_SNOWMOBILES**: This value indicates that the corresponding leaf category contains Snowmobiles on the United States marketplace. - **US_POWERSPORTS**: This value indicates that the corresponding leaf category contains Powersports vehicles on the United States marketplace. - **US_SCOOTERS**: This value indicates that the corresponding leaf category contains Scooters on the United States marketplace. - **US_GOLF_CARTS**: This value indicates that the corresponding leaf category contains Golf Carts on the United States marketplace. - **US_WATERCRAFTS**: This value indicates that the corresponding leaf category contains Watercraft vehicles on the United States marketplace. - **DE_MOTORCYCLES**: This value indicates that the corresponding leaf category contains Motorcycles on the Germany marketplace. - **DE_SCOOTERS**: This value indicates that the corresponding leaf category contains Scooters on the Germany marketplace. - **UK_MOTORCYCLES**: This value indicates that the corresponding leaf category contains Motorcycles on the Great Britain marketplace. - **UK_SCOOTERS**: This value indicates that the corresponding leaf category contains Scooters on the Great Britain marketplace. - **IT_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the on the Italy marketplace. - **FR_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the on the France marketplace. - **ES_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the on the Spain marketplace. - **CA_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the on the Canada marketplace. - **DEFAULT_VALUE**: This enumeration value may be returned if the vehicle group cannot be determined.",
+        "description": "This type contains enumerated values defining different motor vehicle groups across eBay marketplaces. | - **US_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the US Motors marketplace. - **US_MOTORCYCLES**: This value indicates that the corresponding leaf category contains Motorcycles on the United States marketplace. - **DE_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the Germany marketplace. - **UK_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the Great Britain marketplace. - **US_ATV**: This value indicates that the corresponding leaf category contains ATVs on the United States marketplace. - **AU_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the Australia marketplace. - **US_BOATS**: This value indicates that the corresponding leaf category contains Boats on the United States marketplace. - **US_ATV_UTV**: This value indicates that the corresponding leaf category contains ATVs and UTVs on the United States marketplace. - **US_SNOWMOBILES**: This value indicates that the corresponding leaf category contains Snowmobiles on the United States marketplace. - **US_POWERSPORTS**: This value indicates that the corresponding leaf category contains Powersports vehicles on the United States marketplace. - **US_SCOOTERS**: This value indicates that the corresponding leaf category contains Scooters on the United States marketplace. - **US_GOLF_CARTS**: This value indicates that the corresponding leaf category contains Golf Carts on the United States marketplace. - **US_WATERCRAFTS**: This value indicates that the corresponding leaf category contains Watercraft vehicles on the United States marketplace. - **DE_MOTORCYCLES**: This value indicates that the corresponding leaf category contains Motorcycles on the Germany marketplace. - **DE_SCOOTERS**: This value indicates that the corresponding leaf category contains Scooters on the Germany marketplace. - **UK_MOTORCYCLES**: This value indicates that the corresponding leaf category contains Motorcycles on the Great Britain marketplace. - **UK_SCOOTERS**: This value indicates that the corresponding leaf category contains Scooters on the Great Britain marketplace. - **IT_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the Italy marketplace. - **FR_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the France marketplace. - **ES_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the Spain marketplace. - **CA_CARS_AND_TRUCKS**: This value indicates that the corresponding leaf category contains Cars & Trucks listings on the Canada marketplace. - **DEFAULT_VALUE**: This enumeration value may be returned if the vehicle group cannot be determined.",
         "enum": [
           "US_CARS_AND_TRUCKS",
           "US_MOTORCYCLES",
@@ -4051,7 +4051,7 @@
         ]
       },
       "CountryCodeEnum": {
-        "type": "object",
+        "type": "string",
         "description": "This enumerated type lists the two-letter <a href=\"https://www.iso.org/iso-3166-country-codes.html \" title=\"https://www.iso.org \" target=\"_blank\">ISO 3166</a> code representing a country. | - **AD**: Andorra - **AE**: United Arab Emirates - **AF**: Afghanistan - **AG**: Antigua and Barbuda - **AI**: Anguilla - **AL**: Albania - **AM**: Armenia - **AN**: Netherlands Antilles - **AO**: Angola - **AQ**: Antarctica - **AR**: Argentina - **AS**: American Samoa - **AT**: Austria - **AU**: Australia - **AW**: Aruba - **AX**: Aland Islands - **AZ**: Azerbaijan - **BA**: Bosnia and Herzegovina - **BB**: Barbados - **BD**: Bangladesh - **BE**: Belgium - **BF**: Burkina Faso - **BG**: Bulgaria - **BH**: Bahrain - **BI**: Burundi - **BJ**: Benin - **BL**: Saint Barthelemy - **BM**: Bermuda - **BN**: Brunei Darussalam - **BO**: Bolivia - **BQ**: Bonaire, Sint Eustatius, and Saba - **BR**: Brazil - **BS**: Bahamas - **BT**: Bhutan - **BV**: Bouvet Island - **BW**: Botswana - **BY**: Belarus - **BZ**: Belize - **CA**: Canada - **CC**: Cocos (Keeling) Islands - **CD**: The Democratic Republic of the Congo - **CF**: Central African Republic - **CG**: Congo - **CH**: Switzerland - **CI**: Cote d'Ivoire - **CK**: Cook Islands - **CL**: Chile - **CM**: Cameroon - **CN**: China - **CO**: Colombia - **CR**: Costa Rica - **CU**: Cuba - **CV**: Cape Verde - **CW**: Curacao - **CX**: Christmas Island - **CY**: Cyprus - **CZ**: Czech Republic - **DE**: Germany - **DJ**: Djibouti - **DK**: Denmark - **DM**: Dominica - **DO**: Dominican Republic - **DZ**: Algeria - **EC**: Ecuador - **EE**: Estonia - **EG**: Egypt - **EH**: Western Sahara - **ER**: Eritrea - **ES**: Spain - **ET**: Ethiopia - **FI**: Finland - **FJ**: Fiji - **FK**: Falkland Islands (Malvinas) - **FM**: Federated States of Micronesia - **FO**: Faroe Islands - **FR**: France - **GA**: Gabon - **GB**: United Kingdom - **GD**: Grenada - **GE**: Georgia - **GF**: French Guiana - **GG**: Guernsey - **GH**: Ghana - **GI**: Gibraltar - **GL**: Greenland - **GM**: Gambia - **GN**: Guinea - **GP**: Guadeloupe - **GQ**: Equatorial Guinea - **GR**: Greece - **GS**: South Georgia and the South Sandwich Islands - **GT**: Guatemala - **GU**: Guam - **GW**: Guinea-Bissau - **GY**: Guyana - **HK**: Hong Kong - **HM**: Heard Island and McDonald Islands - **HN**: Honduras - **HR**: Croatia - **HT**: Haiti - **HU**: Hungary - **ID**: Indonesia - **IE**: Ireland - **IL**: Israel - **IM**: Isle of Man - **IN**: India - **IO**: British Indian Ocean Territory - **IQ**: Iraq - **IR**: Islamic Republic of Iran - **IS**: Iceland - **IT**: Italy - **JE**: Jersey - **JM**: Jamaica - **JO**: Jordan - **JP**: Japan - **KE**: Kenya - **KG**: Kyrgyzstan - **KH**: Cambodia - **KI**: Kiribati - **KM**: Comoros - **KN**: Saint Kitts and Nevis - **KP**: Democratic People's Republic of Korea - **KR**: Republic of Korea - **KW**: Kuwait - **KY**: Cayman Islands - **KZ**: Kazakhstan - **LA**: Lao People's Democratic Republic - **LB**: Lebanon - **LC**: Saint Lucia - **LI**: Liechtenstein - **LK**: Sri Lanka - **LR**: Liberia - **LS**: Lesotho - **LT**: Lithuania - **LU**: Luxembourg - **LV**: Latvia - **LY**: Libyan Arab Jamahiriya - **MA**: Morocco - **MC**: Monaco - **MD**: Republic of Moldova - **ME**: Montenegro - **MF**: Saint Martin (French part) - **MG**: Madagascar - **MH**: Marshall Islands - **MK**: The Former Yugoslav Republic of Macedonia - **ML**: Mali - **MM**: Myanmar - **MN**: Mongolia - **MO**: Macao - **MP**: Northern Mariana Islands - **MQ**: Martinique - **MR**: Mauritania - **MS**: Montserrat - **MT**: Malta - **MU**: Mauritius - **MV**: Maldives - **MW**: Malawi - **MX**: Mexico - **MY**: Malaysia - **MZ**: Mozambique - **NA**: Namibia - **NC**: New Caledonia - **NE**: Niger - **NF**: Norfolk Island - **NG**: Nigeria - **NI**: Nicaragua - **NL**: Netherlands - **NO**: Norway - **NP**: Nepal - **NR**: Nauru - **NU**: Niue - **NZ**: New Zealand - **OM**: Oman - **PA**: Panama - **PE**: Peru - **PF**: French Polynesia. Includes Tahiti - **PG**: Papua New Guinea - **PH**: Philippines - **PK**: Pakistan - **PL**: Poland - **PM**: Saint Pierre and Miquelon - **PN**: Pitcairn - **PR**: Puerto Rico - **PS**: Palestinian territory Occupied - **PT**: Portugal - **PW**: Palau - **PY**: Paraguay - **QA**: Qatar - **RE**: Reunion - **RO**: Romania - **RS**: Serbia - **RU**: Russian Federation - **RW**: Rwanda - **SA**: Saudi Arabia - **SB**: Solomon Islands - **SC**: Seychelles - **SD**: Sudan - **SE**: Sweden - **SG**: Singapore - **SH**: Saint Helena - **SI**: Slovenia - **SJ**: Svalbard and Jan Mayen - **SK**: Slovakia - **SL**: Sierra Leone - **SM**: San Marino - **SN**: Senegal - **SO**: Somalia - **SR**: Suriname - **ST**: Sao Tome and Principe - **SV**: El Salvador - **SX**: Sint Maarten (Dutch part) - **SY**: Syrian Arab Republic - **SZ**: Swaziland - **TC**: Turks and Caicos Islands - **TD**: Chad - **TF**: French Southern Territories - **TG**: Togo - **TH**: Thailand - **TJ**: Tajikistan - **TK**: Tokelau - **TL**: Timor-Leste - **TM**: Turkmenistan - **TN**: Tunisia - **TO**: Tonga - **TR**: Turkey - **TT**: Trinidad and Tobago - **TV**: Tuvalu - **TW**: Taiwan - **TZ**: Tanzania - **UA**: Ukraine - **UG**: Uganda - **UM**: United States Minor Outlying Islands - **US**: United States - **UY**: Uruguay - **UZ**: Uzbekistan - **VA**: Holy See (Vatican City state) - **VC**: Saint Vincent and the Grenadines - **VE**: Venezuela - **VG**: British Virgin Islands - **VI**: the U.S. Virgin Islands - **VN**: Vietnam - **VU**: Vanuatu - **WF**: Wallis and Futuna - **WS**: Samoa - **YE**: Yemen - **YT**: Mayotte - **ZA**: South Africa - **ZM**: Zambia - **ZW**: Zimbabwe",
         "enum": [
           "AD",
@@ -4729,7 +4729,7 @@
       },
       "GeographicExposureEnum": {
         "type": "string",
-        "description": "An enumerated type that indicates if an eBay site or category supports Motors National Listings and/or Motors Local Market listings. | - **National**: This enumeration value indicates the eBay site or category only supports Motors National Listings for the corresponding Motors dealer subscription level/type. - **LocalOnly**: This enumeration value the eBay site or category only supports Motors Local Market Listings for the corresponding Motors dealer subscription level/type. - **LocalOptional**: This enumeration value the eBay site or category supports Motors National Listings and Motors Local Market listing for the corresponding Motors dealer subscription level/type.",
+        "description": "An enumerated type that indicates if an eBay site or category supports Motors National Listings and/or Motors Local Market listings. | - **National**: This enumeration value indicates the eBay site or category only supports Motors National Listings for the corresponding Motors dealer subscription level/type. - **LocalOnly**: This enumeration value indicates the eBay site or category only supports Motors Local Market Listings for the corresponding Motors dealer subscription level/type. - **LocalOptional**: This enumeration value indicates the eBay site or category supports Motors National Listings and Motors Local Market listing for the corresponding Motors dealer subscription level/type.",
         "enum": ["National", "LocalOnly", "LocalOptional"]
       },
       "GetCurrenciesResponse": {
@@ -4845,15 +4845,15 @@
           },
           "conditionDescriptorId": {
             "type": "string",
-            "description": "The unique identification number of a condition descriptor associated with with a <b>conditionDescriptorName</b>. <br><br>For example, <code>40001</code> is the ID for <code>Card Condition</code>.<br><br>These IDs are used in the addItem family of calls of the <b>Trading API</b> to provide condition descriptor names for the item. These IDs are used by the inventoryItem family of calls of the <b>Inventory API</b> to provide condition descriptor names for the item."
+            "description": "The unique identification number of a condition descriptor associated with a <b>conditionDescriptorName</b>. <br><br>For example, <code>40001</code> is the ID for <code>Card Condition</code>.<br><br>These IDs are used in the addItem family of calls of the <b>Trading API</b> to provide condition descriptor names for the item. These IDs are used by the inventoryItem family of calls of the <b>Inventory API</b> to provide condition descriptor names for the item."
           },
           "conditionDescriptorName": {
             "type": "string",
-            "description": "The human-readable label for the condition descriptor associated with the <b>conditionDescriptorID</b>. <br><br>For example, <code>Card Condition</code> is the condition descriptor name for ID <code>40001</code>"
+            "description": "The human-readable label for the condition descriptor associated with the <b>conditionDescriptorID</b>. <br><br>For example, <code>Card Condition</code> is the condition descriptor name for ID <code>40001</code>."
           },
           "conditionDescriptorValues": {
             "type": "array",
-            "description": "This array shows the possible values that map to the corresponding <b>conditionDescriptorName</b> values. Constraint information and help text are also shown for each value. <br><br>For example, The ID <code>40001</code> is ID for the condition descriptor <code>card condition</code>. The ID <code>400012</code> is the ID for the <code>Very Good</code> card condition value.",
+            "description": "This array shows the possible values that map to the corresponding <b>conditionDescriptorName</b> values. Constraint information and help text are also shown for each value. <br><br>For example, the ID <code>40001</code> is the ID for the condition descriptor <code>card condition</code>. The ID <code>400012</code> is the ID for the <code>Very Good</code> card condition value.",
             "items": {
               "$ref": "#/components/schemas/ItemConditionDescriptorValue"
             }
@@ -4900,7 +4900,7 @@
         "properties": {
           "conditionDescriptorValueAdditionalHelpText": {
             "type": "array",
-            "description": "Additional information about the the condition of the item that is not included in the <b>conditionDescriptorValueHelpText</b> field.",
+            "description": "Additional information about the condition of the item that is not included in the <b>conditionDescriptorValueHelpText</b> field.",
             "items": {
               "type": "string"
             }
@@ -4936,7 +4936,7 @@
           },
           "applicableToConditionDescriptorValueIds": {
             "type": "array",
-            "description": "This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor values IDs for the associated condition descriptor values are returned here.",
+            "description": "This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor value IDs for the associated condition descriptor values are returned here.",
             "items": {
               "type": "string"
             }
@@ -5050,7 +5050,7 @@
       },
       "ListingTypeEnum": {
         "type": "string",
-        "description": "This enumerated type contains the selling formats for eBay listings. | - **AUCTION**: This value indicates that the corresponding leaf category supports auction listings. - **AD_TYPE**: This value indicates that the corresponding leaf category supports classified ads in a Real Estate category listings. - **PERSONAL_OFFER**: This value indicates that the corresponding leaf category supports Second chance offer made to a non-winning bidder listings. - **FIXED_PRICE_ITEM**: This value indicates that the corresponding leaf category supports fixed-price listings. - **LEAD_GENERATION**: This value indicates that the corresponding leaf category supports non-Real Estate classified ad listings (the <code>AD_TYPE</code> enumeration value represents Real Estate classified ads).",
+        "description": "This enumerated type contains the selling formats for eBay listings. | - **AUCTION**: This value indicates that the corresponding leaf category supports auction listings. - **AD_TYPE**: This value indicates that the corresponding leaf category supports classified ads in Real Estate category listings. - **PERSONAL_OFFER**: This value indicates that the corresponding leaf category supports Second chance offer made to a non-winning bidder listings. - **FIXED_PRICE_ITEM**: This value indicates that the corresponding leaf category supports fixed-price listings. - **LEAD_GENERATION**: This value indicates that the corresponding leaf category supports non-Real Estate classified ad listings (the <code>AD_TYPE</code> enumeration value represents Real Estate classified ads).",
         "enum": ["AUCTION", "AD_TYPE", "PERSONAL_OFFER", "FIXED_PRICE_ITEM", "LEAD_GENERATION"]
       },
       "ListingTypePoliciesResponse": {
@@ -5123,7 +5123,7 @@
       },
       "MarketplaceIdEnum": {
         "type": "string",
-        "description": "This type contains enumerated values of the standard codes that represent each of the eBay marketplaces. | - **EBAY_US**: Indicates the eBay marketplace for the United States. - **EBAY_CA**: Indicates the eBay marketplace for Canada.<br><br><span class=\"tablenote\"><b>Note:</b> When targeting the French locale of the Canadian marketplace, add the <b>Accept-Language</b> request header and pass in <code>fr-CA</code>. If this locale is not specified, the language will default to English.</span> - **EBAY_GB**: Indicates the eBay marketplace for Great Britain (United Kingdom). - **EBAY_AU**: Indicates the eBay marketplace for Australia. - **EBAY_AT**: Indicates the eBay marketplace for Austria. - **EBAY_BE**: Indicates the eBay marketplace for Belgium. <br><br><span class=\"tablenote\"><b>Note:</b> When targeting the French locale of the Belgium marketplace, add the <b>Accept-Language</b> request header and pass in <code>fr-BE</code>. If this locale is not specified, the language will default to Dutch.</span> - **EBAY_DE**: Indicates the eBay marketplace for Germany. - **EBAY_IT**: Indicates the eBay marketplace for Italy. - **EBAY_NL**: Indicates the eBay marketplace for The Netherlands. - **EBAY_ES**: Indicates the eBay marketplace for Spain. - **EBAY_CH**: Indicates the eBay marketplace for Switzerland. - **EBAY_TW**: Indicates the eBay marketplace for Taiwan. - **EBAY_CZ**: This marketplace is not currently supported. - **EBAY_DK**: This marketplace is not currently supported. - **EBAY_FI**: This marketplace is not currently supported. - **EBAY_FR**: Indicates the eBay marketplace for France. - **EBAY_GR**: This marketplace is not currently supported. - **EBAY_HK**: Indicates the eBay marketplace for Hong Kong. - **EBAY_HU**: This marketplace is not currently supported. - **EBAY_IN**: This marketplace is not currently supported. - **EBAY_ID**: This marketplace is not currently supported. - **EBAY_IE**: Indicates the eBay marketplace for Indicates the eBay marketplace for Ireland. - **EBAY_IL**: This marketplace is not currently supported. - **EBAY_MY**: Indicates the eBay marketplace for Malaysia. - **EBAY_NZ**: This marketplace is not currently supported. - **EBAY_NO**: This marketplace is not currently supported. - **EBAY_PH**: This marketplace is not currently supported. - **EBAY_PL**: Indicates the eBay marketplace for Poland. - **EBAY_PT**: Indicates the eBay marketplace for Portugal. - **EBAY_PR**: This marketplace is not currently supported. - **EBAY_RU**: This marketplace is not currently supported. - **EBAY_SG**: Indicates the eBay marketplace for Singapore. - **EBAY_ZA**: This marketplace is not currently supported. - **EBAY_SE**: This marketplace is not currently supported. - **EBAY_TH**: This marketplace is not currently supported. - **EBAY_VN**: This marketplace is not currently supported. - **EBAY_CN**: This marketplace is not currently supported. - **EBAY_JP**: This marketplace is not currently supported. - **EBAY_PE**: This marketplace is not currently supported. - **EBAY_HALF_US**: No longer used. - **EBAY_MOTORS_US**: Indicates the eBay marketplace is eBay Motors.",
+        "description": "This type contains enumerated values of the standard codes that represent each of the eBay marketplaces. | - **EBAY_US**: Indicates the eBay marketplace for the United States. - **EBAY_CA**: Indicates the eBay marketplace for Canada.<br><br><span class=\"tablenote\"><b>Note:</b> When targeting the French locale of the Canadian marketplace, add the <b>Accept-Language</b> request header and pass in <code>fr-CA</code>. If this locale is not specified, the language will default to English.</span> - **EBAY_GB**: Indicates the eBay marketplace for Great Britain (United Kingdom). - **EBAY_AU**: Indicates the eBay marketplace for Australia. - **EBAY_AT**: Indicates the eBay marketplace for Austria. - **EBAY_BE**: Indicates the eBay marketplace for Belgium. <br><br><span class=\"tablenote\"><b>Note:</b> When targeting the French locale of the Belgium marketplace, add the <b>Accept-Language</b> request header and pass in <code>fr-BE</code>. If this locale is not specified, the language will default to Dutch.</span> - **EBAY_DE**: Indicates the eBay marketplace for Germany. - **EBAY_IT**: Indicates the eBay marketplace for Italy. - **EBAY_NL**: Indicates the eBay marketplace for The Netherlands. - **EBAY_ES**: Indicates the eBay marketplace for Spain. - **EBAY_CH**: Indicates the eBay marketplace for Switzerland. - **EBAY_TW**: Indicates the eBay marketplace for Taiwan. - **EBAY_CZ**: This marketplace is not currently supported. - **EBAY_DK**: This marketplace is not currently supported. - **EBAY_FI**: This marketplace is not currently supported. - **EBAY_FR**: Indicates the eBay marketplace for France. - **EBAY_GR**: This marketplace is not currently supported. - **EBAY_HK**: Indicates the eBay marketplace for Hong Kong. - **EBAY_HU**: This marketplace is not currently supported. - **EBAY_IN**: This marketplace is not currently supported. - **EBAY_ID**: This marketplace is not currently supported. - **EBAY_IE**: Indicates the eBay marketplace for Ireland. - **EBAY_IL**: This marketplace is not currently supported. - **EBAY_MY**: Indicates the eBay marketplace for Malaysia. - **EBAY_NZ**: This marketplace is not currently supported. - **EBAY_NO**: This marketplace is not currently supported. - **EBAY_PH**: This marketplace is not currently supported. - **EBAY_PL**: Indicates the eBay marketplace for Poland. - **EBAY_PT**: Indicates the eBay marketplace for Portugal. - **EBAY_PR**: This marketplace is not currently supported. - **EBAY_RU**: This marketplace is not currently supported. - **EBAY_SG**: Indicates the eBay marketplace for Singapore. - **EBAY_ZA**: This marketplace is not currently supported. - **EBAY_SE**: This marketplace is not currently supported. - **EBAY_TH**: This marketplace is not currently supported. - **EBAY_VN**: This marketplace is not currently supported. - **EBAY_CN**: This marketplace is not currently supported. - **EBAY_JP**: This marketplace is not currently supported. - **EBAY_PE**: This marketplace is not currently supported. - **EBAY_HALF_US**: No longer used. - **EBAY_MOTORS_US**: Indicates the eBay marketplace is eBay Motors.",
         "enum": [
           "EBAY_US",
           "EBAY_CA",
@@ -5298,7 +5298,7 @@
           },
           "kTypeSupported": {
             "type": "boolean",
-            "description": "This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See <a href=\"/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype\" target=\"_blank\">Compatibility by K type</a> for more information"
+            "description": "This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See <a href=\"/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype\" target=\"_blank\">Compatibility by K type</a> for more information."
           },
           "localListingDistances": {
             "type": "array",
@@ -5308,7 +5308,7 @@
             }
           },
           "localMarketAdFormatEnabled": {
-            "description": "Specifies whether this category supports Motor Local Market Classified Ad listings.",
+            "description": "Specifies whether this category supports Motors Local Market Classified Ad listings.",
             "$ref": "#/components/schemas/AdFormatEnabledEnum"
           },
           "localMarketAutoAcceptEnabled": {
@@ -5348,7 +5348,7 @@
             "description": "Indicates whether the category supports a seller creating a Motors Local Market listing without a subscription. This feature is only available to licensed vehicle dealers."
           },
           "localMarketPaymentMethodCheckOutEnabled": {
-            "description": "Indicates if the payment method should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.",
+            "description": "Indicates if the payment method should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.",
             "$ref": "#/components/schemas/ClassifiedAdPaymentMethodEnabledEnum"
           },
           "localMarketPhoneCount": {
@@ -5366,11 +5366,11 @@
           },
           "localMarketSellerContactDetailsEnabled": {
             "type": "boolean",
-            "description": "Specifies the whether this category allows seller-level contact information for Motors Local Market Classified Ad listings."
+            "description": "Specifies whether this category allows seller-level contact information for Motors Local Market Classified Ad listings."
           },
           "localMarketShippingMethodEnabled": {
             "type": "boolean",
-            "description": "Indicates if shipping methods should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled."
+            "description": "Indicates if shipping methods should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled."
           },
           "localMarketSpecialitySubscription": {
             "type": "boolean",
@@ -5621,7 +5621,7 @@
       },
       "PaymentEnum": {
         "type": "string",
-        "description": "An enumerated type that defines the different payment methods that can be used by buyers to pay sellers for purchases.<p><span class=\"tablenote\"><span style=\"color:#004680\"><strong>Note: </strong>This value is only applicable for offline payments.</span></p> | - **CASH_ON_PICKUP**: This enumeration value indicates that cash on pickup is accepted for payment. This value is only applicable for offline payments. - **PAYMENT_SEE_DESCRIPTION**: This enumeration value indicates that payment format is described in the listing description. This value is only applicable for offline payments and is not supported on all marketplaces. - **MOCC**: This enumeration value indicates that a money order or cashiers check is accepted for payment. This value is only applicable for offline payments and is not supported on all marketplaces. - **PERSONAL_CHECK**: This enumeration value indicates that a personal check is accepted for payment. This value is only applicable for offline payments and is not supported on all marketplaces. - **OTHER**: This enumeration value indicates that the payment format accepted for payment is not described by any of the other payment methods. This value is only applicable for offline payments.",
+        "description": "An enumerated type that defines the different payment methods that can be used by buyers to pay sellers for purchases.<p><span class=\"tablenote\"><span style=\"color:#004680\"><strong>Note: </strong>This value is only applicable for offline payments.</span></p> | - **CASH_ON_PICKUP**: This enumeration value indicates that cash on pickup is accepted for payment. This value is only applicable for offline payments. - **PAYMENT_SEE_DESCRIPTION**: This enumeration value indicates that payment format is described in the listing description. This value is only applicable for offline payments and is not supported on all marketplaces. - **MOCC**: This enumeration value indicates that a money order or cashier's check is accepted for payment. This value is only applicable for offline payments and is not supported on all marketplaces. - **PERSONAL_CHECK**: This enumeration value indicates that a personal check is accepted for payment. This value is only applicable for offline payments and is not supported on all marketplaces. - **OTHER**: This enumeration value indicates that the payment format accepted for payment is not described by any of the other payment methods. This value is only applicable for offline payments.",
         "enum": ["CASH_ON_PICKUP", "PAYMENT_SEE_DESCRIPTION", "MOCC", "PERSONAL_CHECK", "OTHER"]
       },
       "Pictogram": {
@@ -5644,7 +5644,7 @@
       },
       "ProductIdentiferEnabledEnum": {
         "type": "string",
-        "description": "This enumerated type specifies whether a leaf category supports or requires a Universal Product Code (UPC), International Standard Book Number (ISBN), or European Article Number (EAN) for products. Collectively, these identifiers are referred to as Global Trade Item Numbers (GTINs).</p> | - **DISABLED**: This value indicates that the corresponding Global Trade Item Number (GTIN) type is not supported for the leaf category. - **ENABLED**: This value indicates that the corresponding Global Trade Item Number (GTIN) type is supported as applicable, but not required for the leaf category - **REQUIRED**: This value indicates that the corresponding Global Trade Item Number (GTIN) type is required for the leaf category, and an Add/Revise operation will fail without this information.",
+        "description": "This enumerated type specifies whether a leaf category supports or requires a Universal Product Code (UPC), International Standard Book Number (ISBN), or European Article Number (EAN) for products. Collectively, these identifiers are referred to as Global Trade Item Numbers (GTINs).</p> | - **DISABLED**: This value indicates that the corresponding Global Trade Item Number (GTIN) type is not supported for the leaf category. - **ENABLED**: This value indicates that the corresponding Global Trade Item Number (GTIN) type is supported as applicable, but not required for the leaf category. - **REQUIRED**: This value indicates that the corresponding Global Trade Item Number (GTIN) type is required for the leaf category, and an Add/Revise operation will fail without this information.",
         "enum": ["DISABLED", "ENABLED", "REQUIRED"]
       },
       "ProductIdentifier": {
@@ -5692,7 +5692,7 @@
           },
           "datasetPropertyName": {
             "type": "array",
-            "description": "This comma-delimted array can be used to define the specific property name(s) that will be returned in the response.<br><br>For example, if you specify <code>Engine</code>, the result set will only contain engines that are compatible with the input criteria.<br><br><span class=\"tablenote\"><b>Note:</b> This array cannot be used alongside <b>dataset</b>. If both are used, an error will occur.</span>",
+            "description": "This comma-delimited array can be used to define the specific property name(s) that will be returned in the response.<br><br>For example, if you specify <code>Engine</code>, the result set will only contain engines that are compatible with the input criteria.<br><br><span class=\"tablenote\"><b>Note:</b> This array cannot be used alongside <b>dataset</b>. If both are used, an error will occur.</span>",
             "items": {
               "type": "string"
             }
@@ -5872,7 +5872,7 @@
         "properties": {
           "dataset": {
             "type": "string",
-            "description": "This field defines the types of properties are returned for the specified catalog-enabled category.<br><br><b>Valid values:</b><ul><li><code>DisplayableProductDetails</code>: Properties for use in a user interface to describe products.</li><li><code>DisplayableSearchResults</code>: Properties for use in results for product searches.</li><li><code>Searchable</code>: Properties for use in searches.</li><li><code>Sortable</code>: Properties that are suitable for sorting.</li></ul>"
+            "description": "This field defines the types of properties that are returned for the specified catalog-enabled category.<br><br><b>Valid values:</b><ul><li><code>DisplayableProductDetails</code>: Properties for use in a user interface to describe products.</li><li><code>DisplayableSearchResults</code>: Properties for use in results for product searches.</li><li><code>Searchable</code>: Properties for use in searches.</li><li><code>Sortable</code>: Properties that are suitable for sorting.</li></ul>"
           },
           "propertyNames": {
             "type": "array",
@@ -5936,7 +5936,7 @@
           },
           "propertyFilters": {
             "type": "array",
-            "description": "This array can be used to specify the compatibility properties used limit the result set. Only values associated with the specified name-value pairs will be returned in the response.<br><br>For example, if the <b>propertyName</b> is set to <code>Make</code> and the <b>propertyValue</b> is set to <code>Honda</code>, only compatible Honda vehicles will be returned.",
+            "description": "This array can be used to specify the compatibility properties used to limit the result set. Only values associated with the specified name-value pairs will be returned in the response.<br><br>For example, if the <b>propertyName</b> is set to <code>Make</code> and the <b>propertyValue</b> is set to <code>Honda</code>, only compatible Honda vehicles will be returned.",
             "items": {
               "$ref": "#/components/schemas/PropertyFilterInner"
             }
@@ -6044,7 +6044,7 @@
       },
       "ReturnMethodEnum": {
         "type": "string",
-        "description": "An enum list that defines the values you can supply for specifying a return. | - **REPLACEMENT**: This value indicates that the buy may request a replacement instead of a monetary refund if they return an item. This value is valid only within the US marketplace.",
+        "description": "An enum list that defines the values you can supply for specifying a return. | - **REPLACEMENT**: This value indicates that the buyer may request a replacement instead of a monetary refund if they return an item. This value is valid only within the US marketplace.",
         "enum": ["REPLACEMENT"]
       },
       "ReturnPolicy": {
@@ -6079,36 +6079,36 @@
         "properties": {
           "policyDescriptionEnabled": {
             "type": "boolean",
-            "description": "If set to <code>true</code>, this flag indicates you can supply a detailed return policy description within your return policy (for example, by populating the <b>returnInstructions</b> field in the Account API's <b>createReturnPolicy</b>). User-supplied return policy details are allowed only in the DE, ES, FR, and IT marketplaces.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to setup your return policy, return instructions are defined differently.<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.returnInstructions\" target=\"_blank\">returnInstructions</a> to provide both domestic and international return instructions for the business policy.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using the legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.Description\" target=\"_blank\">Item.ReturnPolicyDescription</a> to provide both domestic and internation return instructions for the business policy.</li></ul></span>"
+            "description": "If set to <code>true</code>, this flag indicates you can supply a detailed return policy description within your return policy (for example, by populating the <b>returnInstructions</b> field in the Account API's <b>createReturnPolicy</b>). User-supplied return policy details are allowed only in the DE, ES, FR, and IT marketplaces.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to set up your return policy, return instructions are defined differently.<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.returnInstructions\" target=\"_blank\">returnInstructions</a> to provide both domestic and international return instructions for the business policy.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using the legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.Description\" target=\"_blank\">Item.ReturnPolicyDescription</a> to provide both domestic and international return instructions for the business policy.</li></ul></span>"
           },
           "refundMethods": {
             "type": "array",
-            "description": "A list of refund methods allowed for the associated category.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to setup your return policy, available refund methods are defined differently.<ul><li><b>Account v1 API</b><br/>When using the <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> methods to create/manage business policies, use the appropriate <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy#request.refundMethod\" target=\"_blank\">refundMethod</a> field to specify the refund method for both domestic and international returns for the business policy.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.RefundOption\" target=\"_blank\">RefundOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalRefundOption\" target=\"_blank\">InternationalRefundOption</a> to specify the domestic and international refund method, respectively, for returns for the business policy.<br/><br/>Note that if <b>MONEY_BACK</b> is returned by <b>getReturnPolicies</b>, use <b>MoneyBack</b> in <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.RefundOption\" target=\"_blank\">RefundOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalRefundOption\" target=\"_blank\">InternationalRefundOption</a>.</li></ul></span>",
+            "description": "A list of refund methods allowed for the associated category.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to set up your return policy, available refund methods are defined differently.<ul><li><b>Account v1 API</b><br/>When using the <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> methods to create/manage business policies, use the appropriate <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy#request.refundMethod\" target=\"_blank\">refundMethod</a> field to specify the refund method for both domestic and international returns for the business policy.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.RefundOption\" target=\"_blank\">RefundOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalRefundOption\" target=\"_blank\">InternationalRefundOption</a> to specify the domestic and international refund method, respectively, for returns for the business policy.<br/><br/>Note that if <b>MONEY_BACK</b> is returned by <b>getReturnPolicies</b>, use <b>MoneyBack</b> in <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.RefundOption\" target=\"_blank\">RefundOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalRefundOption\" target=\"_blank\">InternationalRefundOption</a>.</li></ul></span>",
             "items": {
               "$ref": "#/components/schemas/RefundMethodEnum"
             }
           },
           "returnMethods": {
             "type": "array",
-            "description": "A list of return methods allowed for the associated category.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to setup your return policy, available return methods are defined differently.<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy#request.returnMethod\" target=\"_blank\">returnMethod</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.internationalOverride.returnMethod\" target=\"_blank\">internationalOverride.returnMethod</a> to specify the domestic and international return method, respectively, for the business policy.</li></ul></span>",
+            "description": "A list of return methods allowed for the associated category.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to set up your return policy, available return methods are defined differently.<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy#request.returnMethod\" target=\"_blank\">returnMethod</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.internationalOverride.returnMethod\" target=\"_blank\">internationalOverride.returnMethod</a> to specify the domestic and international return method, respectively, for the business policy.</li></ul></span>",
             "items": {
               "$ref": "#/components/schemas/ReturnMethodEnum"
             }
           },
           "returnPeriods": {
             "type": "array",
-            "description": "A list of return periods allowed for the associated category.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to setup your return policy, return periods are defined differently.<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use the <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.returnPeriod\" target=\"_blank\">returnPeriod</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.internationalOverride.returnPeriod\" target=\"_blank\">internationalOverride.returnPeriod</a> containers to set the return period(s) for the business policy. You will use the supported values returned under the <code>returnPeriods</code> array in the <b>getReturnPolicies</b> response.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.ReturnsWithinOption\" target=\"_blank\">ReturnsWithinOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalReturnsWithinOption\" target=\"_blank\">InternationalReturnsWithinOption</a> to pass in one of the supported enum values defined in <a href=\"/devzone/xml/docs/Reference/eBay/types/ReturnsWithinOptionsCodeType.html\" target=\"_blank\">ReturnsWithinOptionsCodeType</a>.<br/><br/>For example, if a value of <b>30</b> is returned in the <a href=\"/api-docs/sell/metadata/resources/marketplace/methods/getReturnPolicies#response.returnPolicies.domestic.returnPeriods.value\" target=\"_blank\">returnPeriods.value</a> field of <b>getReturnPolicies</b>, use <b>Days_30</b> in <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.ReturnsWithinOption\" target=\"_blank\">ReturnsWithinOption</a> or <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalReturnsWithinOption\" target=\"_blank\">InternationalReturnsWithinOption</a>.</li></ul></span>",
+            "description": "A list of return periods allowed for the associated category.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to set up your return policy, return periods are defined differently.<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use the <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.returnPeriod\" target=\"_blank\">returnPeriod</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.internationalOverride.returnPeriod\" target=\"_blank\">internationalOverride.returnPeriod</a> containers to set the return period(s) for the business policy. You will use the supported values returned under the <code>returnPeriods</code> array in the <b>getReturnPolicies</b> response.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.ReturnsWithinOption\" target=\"_blank\">ReturnsWithinOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalReturnsWithinOption\" target=\"_blank\">InternationalReturnsWithinOption</a> to pass in one of the supported enum values defined in <a href=\"/devzone/xml/docs/Reference/eBay/types/ReturnsWithinOptionsCodeType.html\" target=\"_blank\">ReturnsWithinOptionsCodeType</a>.<br/><br/>For example, if a value of <b>30</b> is returned in the <a href=\"/api-docs/sell/metadata/resources/marketplace/methods/getReturnPolicies#response.returnPolicies.domestic.returnPeriods.value\" target=\"_blank\">returnPeriods.value</a> field of <b>getReturnPolicies</b>, use <b>Days_30</b> in <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.ReturnsWithinOption\" target=\"_blank\">ReturnsWithinOption</a> or <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalReturnsWithinOption\" target=\"_blank\">InternationalReturnsWithinOption</a>.</li></ul></span>",
             "items": {
               "$ref": "#/components/schemas/TimeDuration"
             }
           },
           "returnsAcceptanceEnabled": {
             "type": "boolean",
-            "description": "A value of <code>true</code> in this field indicates that return policies are applicable to the corresponding leaf category.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to setup your return policy, whether or not you accept returns is configured as follows:<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.returnsAccepted\" target=\"_blank\">returnsAccepted</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy#request.internationalOverride.returnsAccepted\" target=\"_blank\">internationalOverride.returnsAccepted</a> to indicate whether or not you accept returns.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.ReturnsAcceptedOption\" target=\"_blank\">ReturnsAcceptedOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalReturnsAcceptedOption\" target=\"_blank\">InternationalReturnsAcceptedOption</a> to indicate whether or not you accept returns.</li></ul></span>"
+            "description": "A value of <code>true</code> in this field indicates that return policies are applicable to the corresponding leaf category.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to set up your return policy, whether or not you accept returns is configured as follows:<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.returnsAccepted\" target=\"_blank\">returnsAccepted</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy#request.internationalOverride.returnsAccepted\" target=\"_blank\">internationalOverride.returnsAccepted</a> to indicate whether or not you accept returns.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.ReturnsAcceptedOption\" target=\"_blank\">ReturnsAcceptedOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalReturnsAcceptedOption\" target=\"_blank\">InternationalReturnsAcceptedOption</a> to indicate whether or not you accept returns.</li></ul></span>"
           },
           "returnShippingCostPayers": {
             "type": "array",
-            "description": "A list of allowed values for who pays for the return shipping cost.<br><br>Note that for SNAD returns, the seller is always responsible for the return shipping cost.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to setup your return policy, specifiying that the buyer or seller is responsible for paying for return shipping costs is defined differently.<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.returnShippingCostPayer\" target=\"_blank\">returnShippingCostPayer</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.internationalOverride.returnShippingCostPayer\" target=\"_blank\">internationalOverride.returnShippingCostPayer</a> to specify if the buyer or seller is responsible for paying return shipping charges for the business policy.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.ShippingCostPaidByOption\" target=\"_blank\">ShippingCostPaidByOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalShippingCostPaidByOption\" target=\"_blank\">InternationalShippingCostPaidByOption</a> fields to specify if the buyer or seller is responsible for paying return shipping charges for the business policy.</li></ul></span>",
+            "description": "A list of allowed values for who pays for the return shipping cost.<br><br>Note that for SNAD returns, the seller is always responsible for the return shipping cost.<br/><br/><span class=\"tablenote\"><strong>Note:</strong> Depending on the API used to set up your return policy, specifying that the buyer or seller is responsible for paying for return shipping costs is defined differently.<ul><li><b>Account v1 API</b><br/>When using <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy\" target=\"_blank\">createReturnPolicy</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/updateReturnPolicy\" target=\"_blank\">updateReturnPolicy</a> to create/manage business policies, use <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.returnShippingCostPayer\" target=\"_blank\">returnShippingCostPayer</a> and <a href=\"/api-docs/sell/account/resources/return_policy/methods/createReturnPolicy#request.internationalOverride.returnShippingCostPayer\" target=\"_blank\">internationalOverride.returnShippingCostPayer</a> to specify if the buyer or seller is responsible for paying return shipping charges for the business policy.</li><li><b>Trading API or Sell Feed API</b><br/><br.>When using legacy <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy\" target=\"_blank\">ReturnPolicy</a> fields, use <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.ShippingCostPaidByOption\" target=\"_blank\">ShippingCostPaidByOption</a> and <a href=\"/devzone/xml/docs/Reference/eBay/AddItem.html#Request.Item.ReturnPolicy.InternationalShippingCostPaidByOption\" target=\"_blank\">InternationalShippingCostPaidByOption</a> fields to specify if the buyer or seller is responsible for paying return shipping charges for the business policy.</li></ul></span>",
             "items": {
               "$ref": "#/components/schemas/ReturnShippingCostPayerEnum"
             }
@@ -6194,7 +6194,7 @@
             }
           }
         },
-        "description": "This type provides applicable shipping carrier metadata for returned for the marketplace."
+        "description": "This type provides applicable shipping carrier metadata returned for the marketplace."
       },
       "ShippingExcludeLocation": {
         "type": "object",
@@ -6525,7 +6525,7 @@
         "properties": {
           "categoryId": {
             "type": "string",
-            "description": "The unique identifier of the eBay leaf category for which compatibility details are being retrieved. This category must be a valid eBay category on the specified eBay marketplace, and the category must support parts compatibility for cars, trucks, or motorcycles.<br><br>Use the <a href=\"/develop/api/sell/metadata_api#sell-metadata_api-marketplace-getautomotivepartscompatibilitypolicies\">getAutomotivePartsCompatibilityPolicies</a> method to retrieve a list of categories that support parts compatibility by specification. For the categories in the response that support compatibility by specification, you’ll see <code>SPECIFICATIONS</code> as the value for the <b>compatibilityBasedOn</b> field "
+            "description": "The unique identifier of the eBay leaf category for which compatibility details are being retrieved. This category must be a valid eBay category on the specified eBay marketplace, and the category must support parts compatibility for cars, trucks, or motorcycles.<br><br>Use the <a href=\"/develop/api/sell/metadata_api#sell-metadata_api-marketplace-getautomotivepartscompatibilitypolicies\">getAutomotivePartsCompatibilityPolicies</a> method to retrieve a list of categories that support parts compatibility by specification. For the categories in the response that support compatibility by specification, you’ll see <code>SPECIFICATIONS</code> as the value for the <b>compatibilityBasedOn</b> field."
           },
           "compatibilityPropertyFilters": {
             "type": "array",
@@ -6602,7 +6602,7 @@
       },
       "TimeDurationUnitEnum": {
         "type": "string",
-        "description": "An enum value that specifies the time-measurement unit that's used to express a time span. | - **YEAR**: Time duration is based on a number of years. - **MONTH**: Time duration is based on a number of months - **DAY**: Time duration is based on a number of days. - **HOUR**: Time duration is based on a number of hours. - **CALENDAR_DAY**: Time duration is based on a number of calendar days, including Saturday and Sunday. This time duration does not exclude holidays. - **BUSINESS_DAY**: Time duration is based on a number of business days, or 'working days' (normally Monday through Friday). This excludes Sunday and all holidays in the time duration and, depending on the location, can include or exclude Saturday. - **MINUTE**: Time duration is based on a number of minutes. - **SECOND**: Time duration is based on a number of seconds. - **MILLISECOND**: Time duration is based on a number of milliseconds.",
+        "description": "An enum value that specifies the time-measurement unit that's used to express a time span. | - **YEAR**: Time duration is based on a number of years. - **MONTH**: Time duration is based on a number of months. - **DAY**: Time duration is based on a number of days. - **HOUR**: Time duration is based on a number of hours. - **CALENDAR_DAY**: Time duration is based on a number of calendar days, including Saturday and Sunday. This time duration does not exclude holidays. - **BUSINESS_DAY**: Time duration is based on a number of business days, or 'working days' (normally Monday through Friday). This excludes Sunday and all holidays in the time duration and, depending on the location, can include or exclude Saturday. - **MINUTE**: Time duration is based on a number of minutes. - **SECOND**: Time duration is based on a number of seconds. - **MILLISECOND**: Time duration is based on a number of milliseconds.",
         "enum": [
           "YEAR",
           "MONTH",

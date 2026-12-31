@@ -31,7 +31,7 @@ namespace EBay.ListingMetadata.Generated.Metadata.Models
         public IDictionary<string, object> AdditionalData { get; set; }
         /// <summary>If this field is returned as true, the corresponding category supports immediate payment for listings. The immediate payment feature is applicable to fixed-price listings, to auction listings with the Buy It Now option enabled, and for a motor vehicle listing that requires an initial deposit. If the immediate payment feature is enabled for a listing, the buyer must pay immediately after clicking the &apos;Buy it Now&apos; button. This field is only returned when true.</summary>
         public bool? AutoPayEnabled { get; set; }
-        /// <summary>If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only.</summary>
+        /// <summary>If this field is returned as true, the corresponding category supports business-to-business (B2B) VAT listings. If this field is not present, the category does not support B2B VAT listings. This field is not returned when false. This feature is applicable to the eBay Germany (DE), Austria (AT), and Switzerland (CH) sites only.</summary>
         public bool? B2bVatEnabled { get; set; }
         /// <summary>The unique identifier of the eBay leaf category for which metadata is being returned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

@@ -77,7 +77,7 @@ namespace EBay.ListingMetadata.Generated.Metadata.Models
         public int? EbayMotorsProStreetCount { get; set; }
         /// <summary>If returned as &lt;code&gt;true&lt;/code&gt;, this indicates the category supports the use of an eBay Product ID (e.g. ePID) to identify which motorcycles and/or scooters are compatible with a motor vehicle part or accessory. ePIDs can only be used to identify motorcycles and scooters on the Germany and UK sites.</summary>
         public bool? EpidSupported { get; set; }
-        /// <summary>This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype&quot; target=&quot;_blank&quot;&gt;Compatibility by K type&lt;/a&gt; for more information</summary>
+        /// <summary>This field indicates whether or not the category supports the use of a K type to identify the cars and trucks compatible with a motor vehicle part or accessory. Only the AU, DE, ES, FR, IT, and UK marketplaces support the use of K types. See &lt;a href=&quot;/api-docs/user-guides/static/trading-user-guide/manually-specify-compatibility.html#ktype&quot; target=&quot;_blank&quot;&gt;Compatibility by K type&lt;/a&gt; for more information.</summary>
         public bool? KTypeSupported { get; set; }
         /// <summary>This array shows the supported distances (in miles) for different types of Local Market subscription types in this category. Motor vehicle listings will be shown to buyers located within these proximities of the vehicle&apos;s location.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
@@ -87,7 +87,7 @@ namespace EBay.ListingMetadata.Generated.Metadata.Models
 #else
         public List<global::EBay.ListingMetadata.Generated.Metadata.Models.LocalListingDistance> LocalListingDistances { get; set; }
 #endif
-        /// <summary>Specifies whether this category supports Motor Local Market Classified Ad listings.</summary>
+        /// <summary>Specifies whether this category supports Motors Local Market Classified Ad listings.</summary>
         public global::EBay.ListingMetadata.Generated.Metadata.Models.AdFormatEnabledEnum? LocalMarketAdFormatEnabled { get; set; }
         /// <summary>Specifies whether this category supports auto-accept for Best Offers for Motors Local Market Classified Ads.</summary>
         public bool? LocalMarketAutoAcceptEnabled { get; set; }
@@ -107,7 +107,7 @@ namespace EBay.ListingMetadata.Generated.Metadata.Models
         public bool? LocalMarketCounterOfferEnabled { get; set; }
         /// <summary>Indicates whether the category supports a seller creating a Motors Local Market listing without a subscription. This feature is only available to licensed vehicle dealers.</summary>
         public bool? LocalMarketNonSubscription { get; set; }
-        /// <summary>Indicates if the payment method should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.</summary>
+        /// <summary>Indicates if the payment method should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.</summary>
         public global::EBay.ListingMetadata.Generated.Metadata.Models.ClassifiedAdPaymentMethodEnabledEnum? LocalMarketPaymentMethodCheckOutEnabled { get; set; }
         /// <summary>Indicates the number of phone numbers that can be included through contact information for this category.</summary>
         public int? LocalMarketPhoneCount { get; set; }
@@ -115,9 +115,9 @@ namespace EBay.ListingMetadata.Generated.Metadata.Models
         public bool? LocalMarketPremiumSubscription { get; set; }
         /// <summary>Indicates whether the category supports the Regular level subscription to Motors Local Market listings. This feature is only available to licensed vehicle dealers.</summary>
         public bool? LocalMarketRegularSubscription { get; set; }
-        /// <summary>Specifies the whether this category allows seller-level contact information for Motors Local Market Classified Ad listings.</summary>
+        /// <summary>Specifies whether this category allows seller-level contact information for Motors Local Market Classified Ad listings.</summary>
         public bool? LocalMarketSellerContactDetailsEnabled { get; set; }
-        /// <summary>Indicates if shipping methods should be displayed to the user for this category in an Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.</summary>
+        /// <summary>Indicates if shipping methods should be displayed to the user for this category in a Motors Local Market Classified Ad listing. Even if enabled, checkout may or may not be enabled.</summary>
         public bool? LocalMarketShippingMethodEnabled { get; set; }
         /// <summary>Indicates whether the category supports the Specialty level subscription to Motors Local Market listings. This feature is only available to licensed vehicle dealers.</summary>
         public bool? LocalMarketSpecialitySubscription { get; set; }
