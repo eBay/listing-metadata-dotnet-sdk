@@ -37,7 +37,7 @@ namespace EBay.ListingMetadata.Generated.Metadata.Models
 #else
         public string ApplicableToConditionDescriptorId { get; set; }
 #endif
-        /// <summary>This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor values IDs for the associated condition descriptor values are returned here.</summary>
+        /// <summary>This array is returned if the corresponding condition descriptor value is required for one or more associated condition descriptor values that must also be specified in a listing. The condition descriptor value IDs for the associated condition descriptor values are returned here.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<string>? ApplicableToConditionDescriptorValueIds { get; set; }

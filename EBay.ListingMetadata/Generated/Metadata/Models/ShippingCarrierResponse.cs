@@ -22,7 +22,7 @@ using System;
 namespace EBay.ListingMetadata.Generated.Metadata.Models
 {
     /// <summary>
-    /// This type provides applicable shipping carrier metadata for returned for the marketplace.
+    /// This type provides applicable shipping carrier metadata returned for the marketplace.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class ShippingCarrierResponse : IAdditionalDataHolder, IParsable

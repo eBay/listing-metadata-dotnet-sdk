@@ -37,7 +37,7 @@ namespace EBay.ListingMetadata.Generated.Metadata.Models
 #else
         public string CategoryId { get; set; }
 #endif
-        /// <summary>This array can be used to specify the compatibility properties used limit the result set. Only values associated with the specified name-value pairs will be returned in the response.&lt;br&gt;&lt;br&gt;For example, if the &lt;b&gt;propertyName&lt;/b&gt; is set to &lt;code&gt;Make&lt;/code&gt; and the &lt;b&gt;propertyValue&lt;/b&gt; is set to &lt;code&gt;Honda&lt;/code&gt;, only compatible Honda vehicles will be returned.</summary>
+        /// <summary>This array can be used to specify the compatibility properties used to limit the result set. Only values associated with the specified name-value pairs will be returned in the response.&lt;br&gt;&lt;br&gt;For example, if the &lt;b&gt;propertyName&lt;/b&gt; is set to &lt;code&gt;Make&lt;/code&gt; and the &lt;b&gt;propertyValue&lt;/b&gt; is set to &lt;code&gt;Honda&lt;/code&gt;, only compatible Honda vehicles will be returned.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::EBay.ListingMetadata.Generated.Metadata.Models.PropertyFilterInner>? PropertyFilters { get; set; }

@@ -37,7 +37,7 @@ namespace EBay.ListingMetadata.Generated.Catalog.Models
 #else
         public string LocalizedAspectValue { get; set; }
 #endif
-        /// <summary>The number of times the value of &lt;strong&gt;localizedAspectValue&lt;/strong&gt; has been used for eBay product listings. By comparing this quantity to the &lt;strong&gt;matchCount&lt;/strong&gt; for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the the &lt;strong&gt;search&lt;/strong&gt; call&apos;s &lt;strong&gt;aspect_filter&lt;/strong&gt; parameter to refine your search.</summary>
+        /// <summary>The number of times the value of &lt;strong&gt;localizedAspectValue&lt;/strong&gt; has been used for eBay product listings. By comparing this quantity to the &lt;strong&gt;matchCount&lt;/strong&gt; for other values of the same aspect, you can present a histogram of the values to sellers, who can use that information to select which aspect value is most appropriate for their product. You can then include the user-selected value in the &lt;strong&gt;search&lt;/strong&gt; call&apos;s &lt;strong&gt;aspect_filter&lt;/strong&gt; parameter to refine your search.</summary>
         public int? MatchCount { get; set; }
         /// <summary>A HATEOAS reference that further refines the search with this particular &lt;strong&gt;localizedAspectValue&lt;/strong&gt;.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER

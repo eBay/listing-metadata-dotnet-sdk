@@ -17,7 +17,7 @@ using System.Runtime.Serialization;
 using System;
 namespace EBay.ListingMetadata.Generated.Metadata.Models
 {
-    /// <summary>An enum list that defines the values you can supply for specifying a return. | - **REPLACEMENT**: This value indicates that the buy may request a replacement instead of a monetary refund if they return an item. This value is valid only within the US marketplace.</summary>
+    /// <summary>An enum list that defines the values you can supply for specifying a return. | - **REPLACEMENT**: This value indicates that the buyer may request a replacement instead of a monetary refund if they return an item. This value is valid only within the US marketplace.</summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public enum ReturnMethodEnum
     {

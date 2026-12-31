@@ -214,7 +214,7 @@ public sealed class MetadataClient
     /// - Coins: Medieval
     /// Note that these coin categories are not leaf categories, so condition grading is available for all leaf categories descending from the above categories (except for rolls, sets, and lots).
     /// Additionally, condition grading is available for Salvage items in select categories for eligible users. Use the <b>getItemConditionPolicies</b> method to see supported categories.
-    /// The identifier of the eBay marketplace is passed in as a path parameter, and unless one or more eBay category IDs are passed in through the <b>filter</b> query parameter, this method will return metadata on every single category for the specified marketplace. If you only want to view item condition metadata for one eBay category or a select group of eBay categories, you can pass in up to 50 eBay category ID through the <b>filter</b> query parameter.
+    /// The identifier of the eBay marketplace is passed in as a path parameter, and unless one or more eBay category IDs are passed in through the <b>filter</b> query parameter, this method will return metadata on every single category for the specified marketplace. If you only want to view item condition metadata for one eBay category or a select group of eBay categories, you can pass in up to 50 eBay category IDs through the <b>filter</b> query parameter.
     /// <b>Important:</b> <b>Certified - Refurbished</b>-eligible sellers, and sellers who are eligible to list with the new values (EXCELLENT_REFURBISHED, VERY_GOOD_REFURBISHED, and GOOD_REFURBISHED) must use an OAuth token created with the <see href="https://developer.ebay.com/api-docs/static/oauth-authorization-code-grant.html">authorization code grant flow</see> and <b>https://api.ebay.com/oauth/api_scope/sell.inventory</b> scope in order to retrieve the refurbished conditions for the relevant categories.
     /// Refurbished item conditions are only supported in the Australia, Canada, French Canada, Germany, France, Italy, UK, and US marketplaces. See the <see href="https://www.ebay.com/sellercenter/ebay-for-business/ebay-refurbished-program">eBay Refurbished Program</see> page in help center for the categories that support refurbished conditions.
     /// These restricted item conditions will not be returned if an OAuth token created with the <see href="https://developer.ebay.com/api-docs/static/oauth-client-credentials-grant.html">client credentials grant flow</see> and <b>https://api.ebay.com/oauth/api_scope</b> scope is used, or if any seller is not eligible to list with that item condition.
@@ -548,7 +548,7 @@ public sealed class MetadataClient
     /// This method is used to retrieve product compatibility property names for the specified compatibility-enabled category.
     /// Compatibility property names can be used alongside the corresponding compatibility property value (retrieved using the <see href="https://developer.ebay.com/develop/api/sell/metadata_api#sell-metadata_api-compatibilities-getcompatibilitypropertyvalues">getCompatibilityPropertyValues</see> method) to describe the assembly for which an item is compatible.
     /// The <b>categoryId</b> of the compatibility-enabled category for which to retrieve compatibility property names is required in the request body.
-    /// By default, all property names within the compatibility category of the specified compatibility-enable category are returned. You can limit the size of the result set by using the <b>dataset</b> array to specify the types of properties you want returned.
+    /// By default, all property names within the compatibility category of the specified compatibility-enabled category are returned. You can limit the size of the result set by using the <b>dataset</b> array to specify the types of properties you want returned.
     /// </summary>
     public Task<PropertyNamesResponse?> GetCompatibilityPropertyNamesAsync(
         string xEBAYCMARKETPLACEID,
@@ -652,7 +652,7 @@ public sealed class MetadataClient
 
     /// <summary>
     /// This method retrieves a list of supported handling times for the specified marketplace. The handling time returned specifies the maximum number of business days the eBay site allows for shipping an item to domestic buyers after receiving a cleared payment. Handling times apply to both domestic and international orders. If the handling time is 1 day, the seller commits to dropping the item off for shipment one business day after payment clears.
-    /// Manage handing times using business policies through the <b>fulfillment_policy</b> resource of the <b>Account v1 API</b>.
+    /// Manage handling times using business policies through the <b>fulfillment_policy</b> resource of the <b>Account v1 API</b>.
     /// </summary>
     public Task<ShippingHandlingTimeResponse?> GetHandlingTimesAsync(
         string marketplaceId,
